@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "py-vec"
+version = "0.1.0"
+description = ""
+authors = ["vithushanms <msvithushan@gmail.com>"]
+readme = "README.md"
+packages = [{include = "py_vec"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+numpy = "^2.3.3"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
